@@ -930,4 +930,5 @@ ScriptsOnlyBuild:
   platform: 19
   scenePathNames:
   - Assets/Scenes/SampleScene.unity
-  playerPath: C:/Users/PC/Documents/Cara a Cara dxs Cientistas/Cara a Cara dxs Cientistas.exe
+  playerPath: C:/Users/PC/Documents/GitHub/CaraACaraCientistas/Build/Cara a Cara
+    dxs Cientistas.exe
